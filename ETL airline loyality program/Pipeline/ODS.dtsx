@@ -1,0 +1,2457 @@
+﻿<?xml version="1.0"?>
+<DTS:Executable xmlns:DTS="www.microsoft.com/SqlServer/Dts"
+  DTS:refId="Package"
+  DTS:CreationDate="5/31/2026 5:14:38 AM"
+  DTS:CreationName="Microsoft.Package"
+  DTS:CreatorComputerName="DESKTOP-CSMEN99"
+  DTS:CreatorName="DESKTOP-CSMEN99\Mina"
+  DTS:DTSID="{14C51DC0-E396-42D5-982F-1AA5405D2379}"
+  DTS:ExecutableType="Microsoft.Package"
+  DTS:LastModifiedProductVersion="17.0.1016.0"
+  DTS:LocaleID="1033"
+  DTS:ObjectName="ODS"
+  DTS:PackageType="5"
+  DTS:VersionBuild="9"
+  DTS:VersionGUID="{8250EDEF-82E5-44DD-AAB2-F767878BB795}">
+  <DTS:Property
+    DTS:Name="PackageFormatVersion">8</DTS:Property>
+  <DTS:ConnectionManagers>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{5D5EBAA5-58EB-4642-996C-763EE28E9102}"
+      DTS:ObjectName="Flat File Connection Manager">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="65001"
+          DTS:ConnectionString="C:\Users\Mina\Downloads\Airline+Loyalty+Program\Customer Loyalty History.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Loyalty Number"
+              DTS:DTSID="{0F78DE1E-558E-4788-A486-2C9FB943D093}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Country"
+              DTS:DTSID="{A82DBD69-2FEF-4F28-BC58-B9500E17699F}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Province"
+              DTS:DTSID="{86D796BD-0241-4E17-9397-9450B98ABF4C}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="City"
+              DTS:DTSID="{D3D8DBB5-2886-4566-9D19-7F97AA2F4D51}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Postal Code"
+              DTS:DTSID="{F05D305A-F154-4881-82C8-9ED4ADF9C5C5}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Gender"
+              DTS:DTSID="{A9D993DF-F3BC-4181-9D56-61A9B006312A}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Education"
+              DTS:DTSID="{4F1A83FD-D5E7-493B-967B-BC62FF37A93D}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Salary"
+              DTS:DTSID="{AA1E8AC6-8736-4DA0-B6F7-AFAEA7FF1D71}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Marital Status"
+              DTS:DTSID="{2F5FB822-CD77-4DD1-987A-0AB9D7461337}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Loyalty Card"
+              DTS:DTSID="{7CE336C3-1B7E-4452-8FB9-7A4C6FD52F62}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="CLV"
+              DTS:DTSID="{A4CBADD1-9E5D-47A0-9FA7-14C40235803B}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Enrollment Type"
+              DTS:DTSID="{B5FFC870-8249-4CE4-9B58-96BC33358A6B}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Enrollment Year"
+              DTS:DTSID="{93705BAA-F711-45B7-9F97-8D52CA08BE02}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Enrollment Month"
+              DTS:DTSID="{A8174A78-0F7C-4555-BC18-8620C1E5A1E4}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Cancellation Year"
+              DTS:DTSID="{7008BC0B-8B27-40E5-827A-98610FAFF134}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Cancellation Month"
+              DTS:DTSID="{4B909234-54B9-4A7C-897D-EF18D8AC07EE}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager 1]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{4589849B-5B9F-4FD6-A44C-A4E9FDBADD79}"
+      DTS:ObjectName="Flat File Connection Manager 1">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="65001"
+          DTS:ConnectionString="C:\Users\Mina\Downloads\Airline+Loyalty+Program\Customer Flight Activity.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Loyalty Number"
+              DTS:DTSID="{F4FC2059-BD35-4747-AB85-787C4EA83CA1}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Year"
+              DTS:DTSID="{506EECAA-DC4E-4C6D-99C9-69A0559B9880}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Month"
+              DTS:DTSID="{C8812D45-04B3-43FA-B10C-103E8BBCAAA2}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Total Flights"
+              DTS:DTSID="{485543C8-8C20-427B-BC5C-3BA8F1306DA9}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Distance"
+              DTS:DTSID="{64C099E5-67AE-4680-9E76-B3845B8D6784}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Points Accumulated"
+              DTS:DTSID="{F9FB8D9A-85E9-4B5E-BD85-02905E7946EF}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Points Redeemed"
+              DTS:DTSID="{F9F735AF-7DBB-48C8-B322-EEAFFBE73EEA}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Dollar Cost Points Redeemed"
+              DTS:DTSID="{2FE6AAD9-F1E5-46DC-AAF4-E328990398C5}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+    <DTS:ConnectionManager
+      DTS:refId="Package.ConnectionManagers[Flat File Connection Manager 2]"
+      DTS:CreationName="FLATFILE"
+      DTS:DTSID="{CE801CFD-2F34-430A-967E-8288B12266B6}"
+      DTS:ObjectName="Flat File Connection Manager 2">
+      <DTS:ObjectData>
+        <DTS:ConnectionManager
+          DTS:Format="Delimited"
+          DTS:LocaleID="1033"
+          DTS:HeaderRowDelimiter="_x000D__x000A_"
+          DTS:ColumnNamesInFirstDataRow="True"
+          DTS:RowDelimiter=""
+          DTS:TextQualifier="_x003C_none_x003E_"
+          DTS:CodePage="1252"
+          DTS:ConnectionString="C:\Users\Mina\Downloads\Airline+Loyalty+Program\Calendar.csv">
+          <DTS:FlatFileColumns>
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Date"
+              DTS:DTSID="{2D4E5A9B-19FE-40C2-AC35-63F0FE8045D3}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Start of Year"
+              DTS:DTSID="{0E6AB211-6ABD-4B3F-B471-D32DAA593137}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x002C_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Start of Quarter"
+              DTS:DTSID="{EEF39F6D-7712-46AE-9464-16B0F24DD113}"
+              DTS:CreationName="" />
+            <DTS:FlatFileColumn
+              DTS:ColumnType="Delimited"
+              DTS:ColumnDelimiter="_x000D__x000A_"
+              DTS:MaximumWidth="50"
+              DTS:DataType="130"
+              DTS:TextQualified="True"
+              DTS:ObjectName="Start of Month"
+              DTS:DTSID="{3D6529EC-2500-4510-B0A5-CDAC1A6A5332}"
+              DTS:CreationName="" />
+          </DTS:FlatFileColumns>
+        </DTS:ConnectionManager>
+      </DTS:ObjectData>
+    </DTS:ConnectionManager>
+  </DTS:ConnectionManagers>
+  <DTS:Variables />
+  <DTS:Executables>
+    <DTS:Executable
+      DTS:refId="Package\Sequence Container"
+      DTS:CreationName="STOCK:SEQUENCE"
+      DTS:Description="Sequence Container"
+      DTS:DTSID="{EE06DF4E-B1C9-42C4-BAD8-124AEED8122D}"
+      DTS:ExecutableType="STOCK:SEQUENCE"
+      DTS:LocaleID="-1"
+      DTS:ObjectName="Sequence Container">
+      <DTS:Variables />
+      <DTS:Executables>
+        <DTS:Executable
+          DTS:refId="Package\Sequence Container\Calender"
+          DTS:CreationName="Microsoft.Pipeline"
+          DTS:Description="Data Flow Task"
+          DTS:DTSID="{93CFF4DA-3C22-4A19-A7DB-0D714D80F516}"
+          DTS:ExecutableType="Microsoft.Pipeline"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Calender"
+          DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <pipeline
+              version="1">
+              <components>
+                <component
+                  refId="Package\Sequence Container\Calender\Flat File Source 1"
+                  componentClassID="Microsoft.FlatFileSource"
+                  contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+                  description="Flat File Source"
+                  localeId="1033"
+                  name="Flat File Source 1"
+                  usesDispositions="true"
+                  version="1">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      description="Specifies whether zero-length columns are treated as null."
+                      name="RetainNulls">true</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                      name="FileNameColumnName"></property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Sequence Container\Calender\Flat File Source 1.Connections[FlatFileConnection]"
+                      connectionManagerID="Package.ConnectionManagers[Flat File Connection Manager 2]"
+                      connectionManagerRefId="Package.ConnectionManagers[Flat File Connection Manager 2]"
+                      name="FlatFileConnection" />
+                  </connections>
+                  <outputs>
+                    <output
+                      refId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output]"
+                      name="Flat File Source Output">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].Columns[Date]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].ExternalColumns[Date]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].Columns[Date]"
+                          name="Date"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].Columns[Start of Year]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].ExternalColumns[Start of Year]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].Columns[Start of Year]"
+                          name="Start of Year"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].Columns[Start of Quarter]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].ExternalColumns[Start of Quarter]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].Columns[Start of Quarter]"
+                          name="Start of Quarter"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].Columns[Start of Month]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].ExternalColumns[Start of Month]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].Columns[Start of Month]"
+                          name="Start of Month"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                      </outputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].ExternalColumns[Date]"
+                          dataType="wstr"
+                          length="50"
+                          name="Date" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].ExternalColumns[Start of Year]"
+                          dataType="wstr"
+                          length="50"
+                          name="Start of Year" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].ExternalColumns[Start of Quarter]"
+                          dataType="wstr"
+                          length="50"
+                          name="Start of Quarter" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].ExternalColumns[Start of Month]"
+                          dataType="wstr"
+                          length="50"
+                          name="Start of Month" />
+                      </externalMetadataColumns>
+                    </output>
+                    <output
+                      refId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Error Output]"
+                      isErrorOut="true"
+                      name="Flat File Source Error Output">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                          codePage="1252"
+                          dataType="text"
+                          description="Flat File Source Error Output Column"
+                          lineageId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                          name="Flat File Source Error Output Column" />
+                        <outputColumn
+                          refId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\Sequence Container\Calender\OLE DB Destination"
+                  componentClassID="Microsoft.OLEDBDestination"
+                  contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+                  description="OLE DB Destination"
+                  name="OLE DB Destination"
+                  usesDispositions="true"
+                  version="4">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the name of the database object used to open a rowset."
+                      name="OpenRowset">[dbo].[Calender]</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the variable that contains the name of the database object used to open a rowset."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="The SQL command to be executed."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the column code page to use when code page information is unavailable from the data source."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Forces the use of the DefaultCodePage property value when describing character data."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the mode used to access the database."
+                      name="AccessMode"
+                      typeConverter="AccessMode">3</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                      name="FastLoadKeepIdentity">false</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                      name="FastLoadKeepNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                      name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                      name="FastLoadMaxInsertCommitSize">2147483647</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Sequence Container\Calender\OLE DB Destination.Connections[OleDbConnection]"
+                      connectionManagerID="{223F0770-D02A-4286-A708-4F90AA02747F}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[LocalHost.Airline_ODS]"
+                      description="The OLE DB runtime connection used to access the database."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                      errorOrTruncationOperation="Insert"
+                      errorRowDisposition="FailComponent"
+                      hasSideEffects="true"
+                      name="OLE DB Destination Input">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Date]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Date"
+                          externalMetadataColumnId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Date]"
+                          lineageId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].Columns[Date]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Start of Year]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Start of Year"
+                          externalMetadataColumnId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Start of Year]"
+                          lineageId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].Columns[Start of Year]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Start of Quarter]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Start of Quarter"
+                          externalMetadataColumnId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Start of Quarter]"
+                          lineageId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].Columns[Start of Quarter]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Start of Month]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Start of Month"
+                          externalMetadataColumnId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Start of Month]"
+                          lineageId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output].Columns[Start of Month]" />
+                      </inputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[id]"
+                          dataType="i4"
+                          name="id" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Date]"
+                          dataType="wstr"
+                          length="50"
+                          name="Date" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Start of Year]"
+                          dataType="wstr"
+                          length="50"
+                          name="Start of Year" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Start of Quarter]"
+                          dataType="wstr"
+                          length="50"
+                          name="Start of Quarter" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Start of Month]"
+                          dataType="wstr"
+                          length="50"
+                          name="Start of Month" />
+                      </externalMetadataColumns>
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\Sequence Container\Calender\OLE DB Destination.Outputs[OLE DB Destination Error Output]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="OLE DB Destination Error Output"
+                      synchronousInputId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Sequence Container\Calender\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Sequence Container\Calender\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Sequence Container\Calender\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Sequence Container\Calender\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+              </components>
+              <paths>
+                <path
+                  refId="Package\Sequence Container\Calender.Paths[Flat File Source Output]"
+                  endId="Package\Sequence Container\Calender\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                  name="Flat File Source Output"
+                  startId="Package\Sequence Container\Calender\Flat File Source 1.Outputs[Flat File Source Output]" />
+              </paths>
+            </pipeline>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Sequence Container\Customer flight activity"
+          DTS:CreationName="Microsoft.Pipeline"
+          DTS:Description="Data Flow Task"
+          DTS:DTSID="{95A5F1DE-902F-4802-82D0-B879E9C95550}"
+          DTS:ExecutableType="Microsoft.Pipeline"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Customer flight activity"
+          DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <pipeline
+              version="1">
+              <components>
+                <component
+                  refId="Package\Sequence Container\Customer flight activity\Flat File Source"
+                  componentClassID="Microsoft.FlatFileSource"
+                  contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+                  description="Flat File Source"
+                  localeId="1033"
+                  name="Flat File Source"
+                  usesDispositions="true"
+                  version="1">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      description="Specifies whether zero-length columns are treated as null."
+                      name="RetainNulls">true</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                      name="FileNameColumnName"></property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Sequence Container\Customer flight activity\Flat File Source.Connections[FlatFileConnection]"
+                      connectionManagerID="Package.ConnectionManagers[Flat File Connection Manager 1]"
+                      connectionManagerRefId="Package.ConnectionManagers[Flat File Connection Manager 1]"
+                      name="FlatFileConnection" />
+                  </connections>
+                  <outputs>
+                    <output
+                      refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output]"
+                      name="Flat File Source Output">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Loyalty Number]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Loyalty Number]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Loyalty Number]"
+                          name="Loyalty Number"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Year]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Year]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Year]"
+                          name="Year"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Month]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Month]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Month]"
+                          name="Month"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Total Flights]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Total Flights]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Total Flights]"
+                          name="Total Flights"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Distance]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Distance]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Distance]"
+                          name="Distance"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Points Accumulated]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Points Accumulated]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Points Accumulated]"
+                          name="Points Accumulated"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Points Redeemed]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Points Redeemed]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Points Redeemed]"
+                          name="Points Redeemed"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Dollar Cost Points Redeemed]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Dollar Cost Points Redeemed]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Dollar Cost Points Redeemed]"
+                          name="Dollar Cost Points Redeemed"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                      </outputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Loyalty Number]"
+                          dataType="wstr"
+                          length="50"
+                          name="Loyalty Number" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Year]"
+                          dataType="wstr"
+                          length="50"
+                          name="Year" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Month]"
+                          dataType="wstr"
+                          length="50"
+                          name="Month" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Total Flights]"
+                          dataType="wstr"
+                          length="50"
+                          name="Total Flights" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Distance]"
+                          dataType="wstr"
+                          length="50"
+                          name="Distance" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Points Accumulated]"
+                          dataType="wstr"
+                          length="50"
+                          name="Points Accumulated" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Points Redeemed]"
+                          dataType="wstr"
+                          length="50"
+                          name="Points Redeemed" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].ExternalColumns[Dollar Cost Points Redeemed]"
+                          dataType="wstr"
+                          length="50"
+                          name="Dollar Cost Points Redeemed" />
+                      </externalMetadataColumns>
+                    </output>
+                    <output
+                      refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Error Output]"
+                      isErrorOut="true"
+                      name="Flat File Source Error Output">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                          codePage="65001"
+                          dataType="text"
+                          description="Flat File Source Error Output Column"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                          name="Flat File Source Error Output Column" />
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\Sequence Container\Customer flight activity\OLE DB Destination"
+                  componentClassID="Microsoft.OLEDBDestination"
+                  contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+                  description="OLE DB Destination"
+                  name="OLE DB Destination"
+                  usesDispositions="true"
+                  version="4">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the name of the database object used to open a rowset."
+                      name="OpenRowset">[dbo].[Customer flight activity]</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the variable that contains the name of the database object used to open a rowset."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="The SQL command to be executed."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the column code page to use when code page information is unavailable from the data source."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Forces the use of the DefaultCodePage property value when describing character data."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the mode used to access the database."
+                      name="AccessMode"
+                      typeConverter="AccessMode">3</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                      name="FastLoadKeepIdentity">false</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                      name="FastLoadKeepNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                      name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                      name="FastLoadMaxInsertCommitSize">2147483647</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Connections[OleDbConnection]"
+                      connectionManagerID="{223F0770-D02A-4286-A708-4F90AA02747F}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[LocalHost.Airline_ODS]"
+                      description="The OLE DB runtime connection used to access the database."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                      errorOrTruncationOperation="Insert"
+                      errorRowDisposition="FailComponent"
+                      hasSideEffects="true"
+                      name="OLE DB Destination Input">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Loyalty Number]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Loyalty Number"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Loyalty Number]"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Loyalty Number]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Year]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Year"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Year]"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Year]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Month]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Month"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Month]"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Month]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Total Flights]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Total Flights"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Total Flights]"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Total Flights]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Distance]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Distance"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Distance]"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Distance]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Points Accumulated]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Points Accumulated"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Points Accumulated]"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Points Accumulated]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Points Redeemed]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Points Redeemed"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Points Redeemed]"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Points Redeemed]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].Columns[Dollar Cost Points Redeemed]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Dollar Cost Points Redeemed"
+                          externalMetadataColumnId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Dollar Cost Points Redeemed]"
+                          lineageId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output].Columns[Dollar Cost Points Redeemed]" />
+                      </inputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[id]"
+                          dataType="i4"
+                          name="id" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Loyalty Number]"
+                          dataType="wstr"
+                          length="50"
+                          name="Loyalty Number" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Year]"
+                          dataType="wstr"
+                          length="50"
+                          name="Year" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Month]"
+                          dataType="wstr"
+                          length="50"
+                          name="Month" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Total Flights]"
+                          dataType="wstr"
+                          length="50"
+                          name="Total Flights" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Distance]"
+                          dataType="wstr"
+                          length="50"
+                          name="Distance" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Points Accumulated]"
+                          dataType="wstr"
+                          length="50"
+                          name="Points Accumulated" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Points Redeemed]"
+                          dataType="wstr"
+                          length="50"
+                          name="Points Redeemed" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input].ExternalColumns[Dollar Cost Points Redeemed]"
+                          dataType="wstr"
+                          length="50"
+                          name="Dollar Cost Points Redeemed" />
+                      </externalMetadataColumns>
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Outputs[OLE DB Destination Error Output]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="OLE DB Destination Error Output"
+                      synchronousInputId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+              </components>
+              <paths>
+                <path
+                  refId="Package\Sequence Container\Customer flight activity.Paths[Flat File Source Output]"
+                  endId="Package\Sequence Container\Customer flight activity\OLE DB Destination.Inputs[OLE DB Destination Input]"
+                  name="Flat File Source Output"
+                  startId="Package\Sequence Container\Customer flight activity\Flat File Source.Outputs[Flat File Source Output]" />
+              </paths>
+            </pipeline>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Sequence Container\Customer loyality history"
+          DTS:CreationName="Microsoft.Pipeline"
+          DTS:Description="Data Flow Task"
+          DTS:DTSID="{CF5CEEC7-EBA1-4A90-9775-014C2F171E2F}"
+          DTS:ExecutableType="Microsoft.Pipeline"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Customer loyality history"
+          DTS:TaskContact="Performs high-performance data extraction, transformation and loading;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <pipeline
+              version="1">
+              <components>
+                <component
+                  refId="Package\Sequence Container\Customer loyality history\CSV"
+                  componentClassID="Microsoft.FlatFileSource"
+                  contactInfo="Flat File Source;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;1"
+                  description="Flat File Source"
+                  localeId="1033"
+                  name="CSV"
+                  usesDispositions="true"
+                  version="1">
+                  <properties>
+                    <property
+                      dataType="System.Boolean"
+                      description="Specifies whether zero-length columns are treated as null."
+                      name="RetainNulls">true</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the name of an output column containing the file name. If no name is specified, no output column containing the file name will be generated."
+                      name="FileNameColumnName"></property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Sequence Container\Customer loyality history\CSV.Connections[FlatFileConnection]"
+                      connectionManagerID="Package.ConnectionManagers[Flat File Connection Manager]"
+                      connectionManagerRefId="Package.ConnectionManagers[Flat File Connection Manager]"
+                      name="FlatFileConnection" />
+                  </connections>
+                  <outputs>
+                    <output
+                      refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output]"
+                      name="Flat File Source Output">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Loyalty Number]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Loyalty Number]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Loyalty Number]"
+                          name="Loyalty Number"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Country]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Country]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Country]"
+                          name="Country"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Province]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Province]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Province]"
+                          name="Province"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[City]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[City]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[City]"
+                          name="City"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Postal Code]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Postal Code]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Postal Code]"
+                          name="Postal Code"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Gender]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Gender]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Gender]"
+                          name="Gender"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Education]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Education]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Education]"
+                          name="Education"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Salary]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Salary]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Salary]"
+                          name="Salary"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Marital Status]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Marital Status]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Marital Status]"
+                          name="Marital Status"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Loyalty Card]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Loyalty Card]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Loyalty Card]"
+                          name="Loyalty Card"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[CLV]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[CLV]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[CLV]"
+                          name="CLV"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Enrollment Type]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Enrollment Type]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Enrollment Type]"
+                          name="Enrollment Type"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Enrollment Year]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Enrollment Year]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Enrollment Year]"
+                          name="Enrollment Year"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Enrollment Month]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Enrollment Month]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Enrollment Month]"
+                          name="Enrollment Month"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Cancellation Year]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Cancellation Year]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Cancellation Year]"
+                          name="Cancellation Year"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Cancellation Month]"
+                          dataType="wstr"
+                          errorOrTruncationOperation="Conversion"
+                          errorRowDisposition="FailComponent"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Cancellation Month]"
+                          length="50"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Cancellation Month]"
+                          name="Cancellation Month"
+                          truncationRowDisposition="FailComponent">
+                          <properties>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the column uses the faster, locale-neutral parsing routines."
+                              name="FastParse">false</property>
+                            <property
+                              dataType="System.Boolean"
+                              description="Indicates whether the data is in binary format."
+                              name="UseBinaryFormat">false</property>
+                          </properties>
+                        </outputColumn>
+                      </outputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Loyalty Number]"
+                          dataType="wstr"
+                          length="50"
+                          name="Loyalty Number" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Country]"
+                          dataType="wstr"
+                          length="50"
+                          name="Country" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Province]"
+                          dataType="wstr"
+                          length="50"
+                          name="Province" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[City]"
+                          dataType="wstr"
+                          length="50"
+                          name="City" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Postal Code]"
+                          dataType="wstr"
+                          length="50"
+                          name="Postal Code" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Gender]"
+                          dataType="wstr"
+                          length="50"
+                          name="Gender" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Education]"
+                          dataType="wstr"
+                          length="50"
+                          name="Education" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Salary]"
+                          dataType="wstr"
+                          length="50"
+                          name="Salary" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Marital Status]"
+                          dataType="wstr"
+                          length="50"
+                          name="Marital Status" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Loyalty Card]"
+                          dataType="wstr"
+                          length="50"
+                          name="Loyalty Card" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[CLV]"
+                          dataType="wstr"
+                          length="50"
+                          name="CLV" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Enrollment Type]"
+                          dataType="wstr"
+                          length="50"
+                          name="Enrollment Type" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Enrollment Year]"
+                          dataType="wstr"
+                          length="50"
+                          name="Enrollment Year" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Enrollment Month]"
+                          dataType="wstr"
+                          length="50"
+                          name="Enrollment Month" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Cancellation Year]"
+                          dataType="wstr"
+                          length="50"
+                          name="Cancellation Year" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].ExternalColumns[Cancellation Month]"
+                          dataType="wstr"
+                          length="50"
+                          name="Cancellation Month" />
+                      </externalMetadataColumns>
+                    </output>
+                    <output
+                      refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Error Output]"
+                      isErrorOut="true"
+                      name="Flat File Source Error Output">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                          codePage="65001"
+                          dataType="text"
+                          description="Flat File Source Error Output Column"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Error Output].Columns[Flat File Source Error Output Column]"
+                          name="Flat File Source Error Output Column" />
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Error Output].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Error Output].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\Sequence Container\Customer loyality history\Derived Column"
+                  componentClassID="Microsoft.DerivedColumn"
+                  contactInfo="Derived Column;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;0"
+                  description="Creates new column values by applying expressions to transformation input columns. Create new columns or overwrite existing ones. For example, concatenate the values from the 'first name' and 'last name' column to make a 'full name' column."
+                  name="Derived Column"
+                  usesDispositions="true">
+                  <inputs>
+                    <input
+                      refId="Package\Sequence Container\Customer loyality history\Derived Column.Inputs[Derived Column Input]"
+                      description="Input to the Derived Column Transformation"
+                      name="Derived Column Input">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\Derived Column.Inputs[Derived Column Input].Columns[Salary]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Salary"
+                          errorOrTruncationOperation="Computation"
+                          errorRowDisposition="FailComponent"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Salary]"
+                          truncationRowDisposition="FailComponent"
+                          usageType="readWrite">
+                          <properties>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Derived Column Expression"
+                              name="Expression">[REPLACENULL](#{Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Salary]},"0")</property>
+                            <property
+                              containsID="true"
+                              dataType="System.String"
+                              description="Derived Column Friendly Expression"
+                              expressionType="Notify"
+                              name="FriendlyExpression">REPLACENULL(Salary,"0")</property>
+                          </properties>
+                        </inputColumn>
+                      </inputColumns>
+                      <externalMetadataColumns />
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\Sequence Container\Customer loyality history\Derived Column.Outputs[Derived Column Output]"
+                      description="Default Output of the Derived Column Transformation"
+                      exclusionGroup="1"
+                      name="Derived Column Output"
+                      synchronousInputId="Package\Sequence Container\Customer loyality history\Derived Column.Inputs[Derived Column Input]">
+                      <externalMetadataColumns />
+                    </output>
+                    <output
+                      refId="Package\Sequence Container\Customer loyality history\Derived Column.Outputs[Derived Column Error Output]"
+                      description="Error Output of the Derived Column Transformation"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="Derived Column Error Output"
+                      synchronousInputId="Package\Sequence Container\Customer loyality history\Derived Column.Inputs[Derived Column Input]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Sequence Container\Customer loyality history\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Sequence Container\Customer loyality history\Derived Column.Outputs[Derived Column Error Output].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+                <component
+                  refId="Package\Sequence Container\Customer loyality history\ODS"
+                  componentClassID="Microsoft.OLEDBDestination"
+                  contactInfo="OLE DB Destination;Microsoft Corporation; Microsoft SQL Server; (C) Microsoft Corporation; All Rights Reserved; http://www.microsoft.com/sql/support;4"
+                  description="OLE DB Destination"
+                  name="ODS"
+                  usesDispositions="true"
+                  version="4">
+                  <properties>
+                    <property
+                      dataType="System.Int32"
+                      description="The number of seconds before a command times out.  A value of 0 indicates an infinite time-out."
+                      name="CommandTimeout">0</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the name of the database object used to open a rowset."
+                      name="OpenRowset">[dbo].[Customer loyality history]</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies the variable that contains the name of the database object used to open a rowset."
+                      name="OpenRowsetVariable"></property>
+                    <property
+                      dataType="System.String"
+                      description="The SQL command to be executed."
+                      name="SqlCommand"
+                      UITypeEditor="Microsoft.DataTransformationServices.Controls.ModalMultilineStringEditor"></property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the column code page to use when code page information is unavailable from the data source."
+                      name="DefaultCodePage">1252</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Forces the use of the DefaultCodePage property value when describing character data."
+                      name="AlwaysUseDefaultCodePage">false</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies the mode used to access the database."
+                      name="AccessMode"
+                      typeConverter="AccessMode">3</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indicates whether the values supplied for identity columns will be copied to the destination. If false, values for identity columns will be auto-generated at the destination. Applies only if fast load is turned on."
+                      name="FastLoadKeepIdentity">false</property>
+                    <property
+                      dataType="System.Boolean"
+                      description="Indicates whether the columns containing null will have null inserted in the destination. If false, columns containing null will have their default values inserted at the destination. Applies only if fast load is turned on."
+                      name="FastLoadKeepNulls">false</property>
+                    <property
+                      dataType="System.String"
+                      description="Specifies options to be used with fast load.  Applies only if fast load is turned on."
+                      name="FastLoadOptions">TABLOCK,CHECK_CONSTRAINTS</property>
+                    <property
+                      dataType="System.Int32"
+                      description="Specifies when commits are issued during data insertion.  A value of 0 specifies that one commit will be issued at the end of data insertion.  Applies only if fast load is turned on."
+                      name="FastLoadMaxInsertCommitSize">2147483647</property>
+                  </properties>
+                  <connections>
+                    <connection
+                      refId="Package\Sequence Container\Customer loyality history\ODS.Connections[OleDbConnection]"
+                      connectionManagerID="{223F0770-D02A-4286-A708-4F90AA02747F}:external"
+                      connectionManagerRefId="Project.ConnectionManagers[LocalHost.Airline_ODS]"
+                      description="The OLE DB runtime connection used to access the database."
+                      name="OleDbConnection" />
+                  </connections>
+                  <inputs>
+                    <input
+                      refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input]"
+                      errorOrTruncationOperation="Insert"
+                      errorRowDisposition="FailComponent"
+                      hasSideEffects="true"
+                      name="OLE DB Destination Input">
+                      <inputColumns>
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[Loyalty Number]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Loyalty Number"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Loyalty Number]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Loyalty Number]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[Country]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Country"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Country]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Country]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[Province]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Province"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Province]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Province]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[City]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="City"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[City]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[City]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[Postal Code]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Postal Code"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Postal Code]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Postal Code]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[Gender]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Gender"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Gender]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Gender]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[Education]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Education"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Education]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Education]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[Salary]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Salary"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Salary]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Salary]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[Marital Status]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Marital Status"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Marital Status]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Marital Status]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[Loyalty Card]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Loyalty Card"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Loyalty Card]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Loyalty Card]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[CLV]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="CLV"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[CLV]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[CLV]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[Enrollment Type]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Enrollment Type"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Enrollment Type]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Enrollment Type]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[Enrollment Year]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Enrollment Year"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Enrollment Year]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Enrollment Year]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[Enrollment Month]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Enrollment Month"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Enrollment Month]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Enrollment Month]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[Cancellation Year]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Cancellation Year"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Cancellation Year]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Cancellation Year]" />
+                        <inputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].Columns[Cancellation Month]"
+                          cachedDataType="wstr"
+                          cachedLength="50"
+                          cachedName="Cancellation Month"
+                          externalMetadataColumnId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Cancellation Month]"
+                          lineageId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output].Columns[Cancellation Month]" />
+                      </inputColumns>
+                      <externalMetadataColumns
+                        isUsed="True">
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[id]"
+                          dataType="i4"
+                          name="id" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Loyalty Number]"
+                          dataType="wstr"
+                          length="50"
+                          name="Loyalty Number" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Country]"
+                          dataType="wstr"
+                          length="50"
+                          name="Country" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Province]"
+                          dataType="wstr"
+                          length="50"
+                          name="Province" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[City]"
+                          dataType="wstr"
+                          length="50"
+                          name="City" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Postal Code]"
+                          dataType="wstr"
+                          length="50"
+                          name="Postal Code" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Gender]"
+                          dataType="wstr"
+                          length="50"
+                          name="Gender" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Education]"
+                          dataType="wstr"
+                          length="50"
+                          name="Education" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Salary]"
+                          dataType="wstr"
+                          length="50"
+                          name="Salary" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Marital Status]"
+                          dataType="wstr"
+                          length="50"
+                          name="Marital Status" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Loyalty Card]"
+                          dataType="wstr"
+                          length="50"
+                          name="Loyalty Card" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[CLV]"
+                          dataType="wstr"
+                          length="50"
+                          name="CLV" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Enrollment Type]"
+                          dataType="wstr"
+                          length="50"
+                          name="Enrollment Type" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Enrollment Year]"
+                          dataType="wstr"
+                          length="50"
+                          name="Enrollment Year" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Enrollment Month]"
+                          dataType="wstr"
+                          length="50"
+                          name="Enrollment Month" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Cancellation Year]"
+                          dataType="wstr"
+                          length="50"
+                          name="Cancellation Year" />
+                        <externalMetadataColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input].ExternalColumns[Cancellation Month]"
+                          dataType="wstr"
+                          length="50"
+                          name="Cancellation Month" />
+                      </externalMetadataColumns>
+                    </input>
+                  </inputs>
+                  <outputs>
+                    <output
+                      refId="Package\Sequence Container\Customer loyality history\ODS.Outputs[OLE DB Destination Error Output]"
+                      exclusionGroup="1"
+                      isErrorOut="true"
+                      name="OLE DB Destination Error Output"
+                      synchronousInputId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input]">
+                      <outputColumns>
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                          dataType="i4"
+                          lineageId="Package\Sequence Container\Customer loyality history\ODS.Outputs[OLE DB Destination Error Output].Columns[ErrorCode]"
+                          name="ErrorCode"
+                          specialFlags="1" />
+                        <outputColumn
+                          refId="Package\Sequence Container\Customer loyality history\ODS.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                          dataType="i4"
+                          lineageId="Package\Sequence Container\Customer loyality history\ODS.Outputs[OLE DB Destination Error Output].Columns[ErrorColumn]"
+                          name="ErrorColumn"
+                          specialFlags="2" />
+                      </outputColumns>
+                      <externalMetadataColumns />
+                    </output>
+                  </outputs>
+                </component>
+              </components>
+              <paths>
+                <path
+                  refId="Package\Sequence Container\Customer loyality history.Paths[Derived Column Output]"
+                  endId="Package\Sequence Container\Customer loyality history\ODS.Inputs[OLE DB Destination Input]"
+                  name="Derived Column Output"
+                  startId="Package\Sequence Container\Customer loyality history\Derived Column.Outputs[Derived Column Output]" />
+                <path
+                  refId="Package\Sequence Container\Customer loyality history.Paths[Flat File Source Output]"
+                  endId="Package\Sequence Container\Customer loyality history\Derived Column.Inputs[Derived Column Input]"
+                  name="Flat File Source Output"
+                  startId="Package\Sequence Container\Customer loyality history\CSV.Outputs[Flat File Source Output]" />
+              </paths>
+            </pipeline>
+          </DTS:ObjectData>
+        </DTS:Executable>
+        <DTS:Executable
+          DTS:refId="Package\Sequence Container\Truncate"
+          DTS:CreationName="Microsoft.ExecuteSQLTask"
+          DTS:Description="Execute SQL Task"
+          DTS:DTSID="{B668B99B-2DD6-4634-BAA1-46FDCC7A805D}"
+          DTS:ExecutableType="Microsoft.ExecuteSQLTask"
+          DTS:LocaleID="-1"
+          DTS:ObjectName="Truncate"
+          DTS:TaskContact="Execute SQL Task; Microsoft Corporation; SQL Server 2025; © 2025 Microsoft Corporation; All Rights Reserved;http://www.microsoft.com/sql/support/default.asp;1"
+          DTS:ThreadHint="0">
+          <DTS:Variables />
+          <DTS:ObjectData>
+            <SQLTask:SqlTaskData
+              SQLTask:Connection="{223F0770-D02A-4286-A708-4F90AA02747F}"
+              SQLTask:SqlStatementSource="Truncate table [Calender];Truncate table [Customer flight activity];Truncate table [Customer loyality history];" xmlns:SQLTask="www.microsoft.com/sqlserver/dts/tasks/sqltask" />
+          </DTS:ObjectData>
+        </DTS:Executable>
+      </DTS:Executables>
+      <DTS:PrecedenceConstraints>
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Sequence Container.PrecedenceConstraints[Constraint]"
+          DTS:CreationName=""
+          DTS:DTSID="{37FA0CF0-E872-47DE-9BAE-24FF2F2753F6}"
+          DTS:From="Package\Sequence Container\Truncate"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Constraint"
+          DTS:To="Package\Sequence Container\Customer loyality history" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Sequence Container.PrecedenceConstraints[Constraint 1]"
+          DTS:CreationName=""
+          DTS:DTSID="{06889A41-CA0E-4780-A67F-E9EFE5876353}"
+          DTS:From="Package\Sequence Container\Customer loyality history"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Constraint 1"
+          DTS:To="Package\Sequence Container\Customer flight activity" />
+        <DTS:PrecedenceConstraint
+          DTS:refId="Package\Sequence Container.PrecedenceConstraints[Constraint 2]"
+          DTS:CreationName=""
+          DTS:DTSID="{14466CFE-8785-45DE-ACC3-BEF7809E3C70}"
+          DTS:From="Package\Sequence Container\Customer flight activity"
+          DTS:LogicalAnd="True"
+          DTS:ObjectName="Constraint 2"
+          DTS:To="Package\Sequence Container\Calender" />
+      </DTS:PrecedenceConstraints>
+    </DTS:Executable>
+  </DTS:Executables>
+  <DTS:DesignTimeProperties><![CDATA[<?xml version="1.0"?>
+<!--This CDATA section contains the layout information of the package. The section includes information such as (x,y) coordinates, width, and height.-->
+<!--If you manually edit this section and make a mistake, you can delete it. -->
+<!--The package will still be able to load normally but the previous layout information will be lost and the designer will automatically re-arrange the elements on the design surface.-->
+<Objects
+  Version="8">
+  <!--Each node below will contain properties that do not affect runtime behavior.-->
+  <Package
+    design-time-name="Package">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="194.4,41.6"
+          Id="Package\Sequence Container\Customer loyality history"
+          TopLeft="6.21428571580614,81.811764436424" />
+        <NodeLayout
+          Size="186.4,41.6"
+          Id="Package\Sequence Container\Customer flight activity"
+          TopLeft="15.6857146460791,149.541176165604" />
+        <NodeLayout
+          Size="120,41.6"
+          Id="Package\Sequence Container\Calender"
+          TopLeft="47.1142861415538,217.576470283922" />
+        <NodeLayout
+          Size="120,41.6"
+          Id="Package\Sequence Container\Truncate"
+          TopLeft="40.6857146992976,8.30588229797701" />
+        <EdgeLayout
+          Id="Package\Sequence Container.PrecedenceConstraints[Constraint]"
+          TopLeft="102.050000207552,49.905882297977">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,31.905882138447"
+              Start="0,0"
+              End="0,24.405882138447">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,24.405882138447" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Sequence Container.PrecedenceConstraints[Constraint 1]"
+          TopLeft="106.150000180943,123.411764436424">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,26.1294117291802"
+              Start="0,0"
+              End="0,18.6294117291802">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,18.6294117291802" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Sequence Container.PrecedenceConstraints[Constraint 2]"
+          TopLeft="108.000000393816,191.141176165604">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="0,26.4352941183174"
+              Start="0,0"
+              End="0,18.9352941183174">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,18.9352941183174" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <ContainerLayout
+          HeaderHeight="43"
+          IsExpanded="True"
+          PanelSize="247.2,314.4"
+          Size="247.2,357.6"
+          Id="Package\Sequence Container"
+          TopLeft="153.571428898342,182.764705722153" />
+      </GraphLayout>
+    </LayoutInfo>
+  </Package>
+  <TaskHost
+    design-time-name="Package\Sequence Container\Customer loyality history">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="8" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="96.8,41.6"
+          Id="Package\Sequence Container\Customer loyality history\CSV"
+          TopLeft="110.000000234161,19.1176470420662" />
+        <NodeLayout
+          Size="99.2,41.6"
+          Id="Package\Sequence Container\Customer loyality history\ODS"
+          TopLeft="119.285714539642,253.117646836956" />
+        <NodeLayout
+          Size="152.8,41.6"
+          Id="Package\Sequence Container\Customer loyality history\Derived Column"
+          TopLeft="117.142857392224,159.929411626625" />
+        <EdgeLayout
+          Id="Package\Sequence Container\Customer loyality history.Paths[Flat File Source Output]"
+          TopLeft="158.400000234161,60.7176470420662">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="35.1428571580624,99.2117645845591"
+              Start="0,0"
+              End="35.1428571580624,91.7117645845591">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,45.6058822922795" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,45.6058822922795"
+                    Point2="0,49.6058822922795"
+                    Point3="4,49.6058822922795" />
+                  <mssgle:LineSegment
+                    End="31.1428571580624,49.6058822922795" />
+                  <mssgle:CubicBezierSegment
+                    Point1="31.1428571580624,49.6058822922795"
+                    Point2="35.1428571580624,49.6058822922795"
+                    Point3="35.1428571580624,53.6058822922795" />
+                  <mssgle:LineSegment
+                    End="35.1428571580624,91.7117645845591" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+        <EdgeLayout
+          Id="Package\Sequence Container\Customer loyality history.Paths[Derived Column Output]"
+          TopLeft="193.542857392224,201.529411626625">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="-24.6571428525813,51.5882352103307"
+              Start="0,0"
+              End="-24.6571428525813,44.0882352103307">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,21.7941176051654" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,21.7941176051654"
+                    Point2="0,25.7941176051654"
+                    Point3="-4,25.7941176051654" />
+                  <mssgle:LineSegment
+                    End="-20.6571428525813,25.7941176051654" />
+                  <mssgle:CubicBezierSegment
+                    Point1="-20.6571428525813,25.7941176051654"
+                    Point2="-24.6571428525813,25.7941176051654"
+                    Point3="-24.6571428525813,29.7941176051654" />
+                  <mssgle:LineSegment
+                    End="-24.6571428525813,44.0882352103307" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Sequence Container\Customer loyality history\ODS">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\Sequence Container\Customer flight activity">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="150.4,41.6"
+          Id="Package\Sequence Container\Customer flight activity\Flat File Source"
+          TopLeft="186.999997213483,38.9999994188547" />
+        <NodeLayout
+          Size="170.4,41.6"
+          Id="Package\Sequence Container\Customer flight activity\OLE DB Destination"
+          TopLeft="196.999997064471,189.999997168779" />
+        <EdgeLayout
+          Id="Package\Sequence Container\Customer flight activity.Paths[Flat File Source Output]"
+          TopLeft="262.199997213483,80.5999994188547">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="19.9999998509884,109.399997749925"
+              Start="0,0"
+              End="19.9999998509884,101.899997749925">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,50.6999988749624" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,50.6999988749624"
+                    Point2="0,54.6999988749624"
+                    Point3="4,54.6999988749624" />
+                  <mssgle:LineSegment
+                    End="15.9999998509884,54.6999988749624" />
+                  <mssgle:CubicBezierSegment
+                    Point1="15.9999998509884,54.6999988749624"
+                    Point2="19.9999998509884,54.6999988749624"
+                    Point3="19.9999998509884,58.6999988749624" />
+                  <mssgle:LineSegment
+                    End="19.9999998509884,101.899997749925" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Sequence Container\Customer flight activity\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+  <TaskHost
+    design-time-name="Package\Sequence Container\Calender">
+    <LayoutInfo>
+      <GraphLayout
+        Capacity="4" xmlns="clr-namespace:Microsoft.SqlServer.IntegrationServices.Designer.Model.Serialization;assembly=Microsoft.SqlServer.IntegrationServices.Graph" xmlns:mssgle="clr-namespace:Microsoft.SqlServer.Graph.LayoutEngine;assembly=Microsoft.SqlServer.Graph" xmlns:assembly="http://schemas.microsoft.com/winfx/2006/xaml">
+        <NodeLayout
+          Size="170.4,41.6"
+          Id="Package\Sequence Container\Calender\OLE DB Destination"
+          TopLeft="185.999997228384,251.999996244907" />
+        <NodeLayout
+          Size="159.2,41.6"
+          Id="Package\Sequence Container\Calender\Flat File Source 1"
+          TopLeft="176.999997362494,89.9999986588955" />
+        <EdgeLayout
+          Id="Package\Sequence Container\Calender.Paths[Flat File Source Output]"
+          TopLeft="256.599997362494,131.599998658896">
+          <EdgeLayout.Curve>
+            <mssgle:Curve
+              StartConnector="{assembly:Null}"
+              EndConnector="14.5999998658896,120.399997586012"
+              Start="0,0"
+              End="14.5999998658896,112.899997586012">
+              <mssgle:Curve.Segments>
+                <mssgle:SegmentCollection
+                  Capacity="5">
+                  <mssgle:LineSegment
+                    End="0,56.199998793006" />
+                  <mssgle:CubicBezierSegment
+                    Point1="0,56.199998793006"
+                    Point2="0,60.199998793006"
+                    Point3="4,60.199998793006" />
+                  <mssgle:LineSegment
+                    End="10.5999998658896,60.199998793006" />
+                  <mssgle:CubicBezierSegment
+                    Point1="10.5999998658896,60.199998793006"
+                    Point2="14.5999998658896,60.199998793006"
+                    Point3="14.5999998658896,64.199998793006" />
+                  <mssgle:LineSegment
+                    End="14.5999998658896,112.899997586012" />
+                </mssgle:SegmentCollection>
+              </mssgle:Curve.Segments>
+            </mssgle:Curve>
+          </EdgeLayout.Curve>
+          <EdgeLayout.Labels>
+            <EdgeLabelCollection />
+          </EdgeLayout.Labels>
+        </EdgeLayout>
+      </GraphLayout>
+    </LayoutInfo>
+  </TaskHost>
+  <PipelineComponentMetadata
+    design-time-name="Package\Sequence Container\Calender\OLE DB Destination">
+    <Properties>
+      <Property>
+        <Name>DataSourceViewID</Name>
+      </Property>
+      <Property>
+        <Name>TableInfoObjectType</Name>
+        <Value
+          type="q2:string">Table</Value>
+      </Property>
+    </Properties>
+  </PipelineComponentMetadata>
+</Objects>]]></DTS:DesignTimeProperties>
+</DTS:Executable>

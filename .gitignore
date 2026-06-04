@@ -1,0 +1,35 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# SSIS Build Output
+bin/
+obj/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
+
+# SSIS Deployment Artifacts
+*.ispac
+
+# SQL Server
+*.ldf
+*.mdf
+*.ndf
+
+# Package cache
+packages/
